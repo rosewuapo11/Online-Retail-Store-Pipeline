@@ -3,7 +3,7 @@ from pathlib import Path
 import zipfile
 
 url = 'https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip'
-data_dir = Path('data/raw')
+data_dir = Path('sqlite_data/sqlite_raw')
 
 def download():  # Download the data from the UCI repository
     r = requests.get(url)
