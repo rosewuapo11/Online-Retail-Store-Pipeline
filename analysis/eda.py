@@ -1,5 +1,4 @@
 import duckdb
-import pandas as pd
 
 conn = duckdb.connect('data/online_retail.duckdb', read_only=True)
     # print(conn.sql("SELECT * FROM online_retail LIMIT 10"))
@@ -30,7 +29,7 @@ all_values = missing_values + values
 missing_percentage: float = (missing_values / all_values) * 100
 print(f"Amount of missing values: {missing_values}")
 print(f"Percentage of missing values: {missing_percentage}")
-# You can drop missing values in descrption as only 0.5% are missing 
+# You can drop missing values in description as only 0.5% are missing 
 # Investigate the missing values in CustomerID
 
 print(conn.sql(f"""
