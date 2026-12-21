@@ -1,0 +1,36 @@
+
+version: 2
+
+models:
+  - name: bronze
+    description: "bronze medallion"
+    columns: 
+      - name: Invoice
+        description: "Invoice_id"
+        data_tests:
+          - not_null
+
+  - name: silver
+    description: "silver medallion"
+    columns:
+      - name: invoice_id
+        description: "Invoice_id"
+        data_tests:
+          - not_null
+          
+  - name: gold
+    description: "gold medallion"
+    columns:
+      - name: invoice_id
+        description: "Invoice_id"
+        data_tests:
+          - unique
+          - not_null
+
+sources:
+  - name: online_retail        # A nickname you choose for this data source
+    database: dev.duckdb    # The actual database name in your warehouse
+    schema: main     # The schema where the raw tables live
+    tables:
+      - name: online_retail           # The exact name of the raw table
+

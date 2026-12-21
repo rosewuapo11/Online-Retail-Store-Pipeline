@@ -1,5 +1,5 @@
-CREATE OR REPLACE TABLE online_retail.silver.online_retail 
-SELECT
+CREATE OR REPLACE TABLE online_retail.silver.online_retail AS
+(SELECT
     Invoice AS invoice_id,
     StockCode AS stock_id,
     TRIM(LOWER(Description)) AS description,
@@ -9,4 +9,4 @@ SELECT
     TRY_CAST("Customer ID" AS INT) AS cust_id,
     TRIM(LOWER(Country)) AS country,
     CURRENT_TIMESTAMP AS loaded_at
-FROM online_retail.bronze.online_retail
+FROM online_retail.bronze.online_retail)
