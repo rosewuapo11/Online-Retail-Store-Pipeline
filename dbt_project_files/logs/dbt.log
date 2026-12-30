@@ -119,3 +119,67 @@ Runtime Error
 [0m17:39:51.118861 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e61c050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e5eccb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e59b570>]}
 [0m17:39:51.119046 [debug] [MainThread]: Flushing usage events
 [0m17:39:51.556431 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:31:23.069533 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108d75d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a41f890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a41f750>]}
+
+
+============================== 15:31:23.072660 | 089d0061-e9c1-46ab-8592-da8eebb5717d ==============================
+[0m15:31:23.072660 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:31:23.072990 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'empty': 'False', 'debug': 'False', 'target_path': 'None', 'introspect': 'True', 'warn_error': 'None', 'invocation_command': 'dbt run', 'indirect_selection': 'eager', 'partial_parse': 'True', 'profiles_dir': '/Users/rosewuapo/.dbt', 'no_print': 'None', 'quiet': 'False', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'version_check': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'hints_enabled': 'True', 'write_json': 'True'}
+[0m15:31:23.073358 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/rosewuapo/Projects/Data Projects/Corner Shop Pipeline/dbt_project_files/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:31:23.075306 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.054270584, "process_in_blocks": "0", "process_kernel_time": 0.136831, "process_mem_max_rss": "121323520", "process_out_blocks": "0", "process_user_time": 0.718965}
+[0m15:31:23.075587 [debug] [MainThread]: Command `dbt run` failed at 15:31:23.075534 after 0.05 seconds
+[0m15:31:23.075755 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a41be10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4b0cb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a45f570>]}
+[0m15:31:23.075910 [debug] [MainThread]: Flushing usage events
+[0m15:31:23.472219 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:32:51.513869 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b075d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c723750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c723610>]}
+
+
+============================== 15:32:51.517243 | efd1e244-2a89-4f04-bd67-858ef56b77d0 ==============================
+[0m15:32:51.517243 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:32:51.517568 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'printer_width': '80', 'invocation_command': 'dbt run', 'write_json': 'True', 'version_check': 'True', 'no_print': 'None', 'hints_enabled': 'True', 'empty': 'False', 'maximum_seed_size_mib': '1', 'log_cache_events': 'False', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'log_path': 'logs', 'use_colors': 'True', 'profiles_dir': '/Users/rosewuapo/.dbt', 'fail_fast': 'False', 'static_parser': 'True', 'quiet': 'False', 'debug': 'False', 'log_format': 'default', 'introspect': 'True'}
+[0m15:32:51.517945 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/rosewuapo/Projects/Data Projects/Corner Shop Pipeline/dbt_project_files/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:32:51.520011 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.059025876, "process_in_blocks": "0", "process_kernel_time": 0.178925, "process_mem_max_rss": "121454592", "process_out_blocks": "0", "process_user_time": 0.779715}
+[0m15:32:51.520331 [debug] [MainThread]: Command `dbt run` failed at 15:32:51.520273 after 0.06 seconds
+[0m15:32:51.520505 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c7e0050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c7b0cb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c75b570>]}
+[0m15:32:51.520662 [debug] [MainThread]: Flushing usage events
+[0m15:32:51.941726 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:35:38.019999 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ca35d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e0e3750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e0e3610>]}
+
+
+============================== 15:35:38.023543 | 6cede007-1c9a-4c66-bdf9-a51a5e7ed080 ==============================
+[0m15:35:38.023543 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:35:38.023875 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'indirect_selection': 'eager', 'version_check': 'True', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'hints_enabled': 'True', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'invocation_command': 'dbt run', 'partial_parse': 'True', 'cache_selected_only': 'False', 'log_path': 'logs', 'profiles_dir': '/Users/rosewuapo/.dbt', 'use_experimental_parser': 'False', 'introspect': 'True', 'use_colors': 'True', 'printer_width': '80', 'debug': 'False', 'write_json': 'True', 'warn_error': 'None', 'log_format': 'default', 'log_cache_events': 'False'}
+[0m15:35:38.024239 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/rosewuapo/Projects/Data Projects/Corner Shop Pipeline/dbt_project_files/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:35:38.026275 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.06278537, "process_in_blocks": "0", "process_kernel_time": 0.160293, "process_mem_max_rss": "122863616", "process_out_blocks": "0", "process_user_time": 0.742989}
+[0m15:35:38.026578 [debug] [MainThread]: Command `dbt run` failed at 15:35:38.026525 after 0.06 seconds
+[0m15:35:38.026757 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e1a0050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e170cb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e11f570>]}
+[0m15:35:38.026915 [debug] [MainThread]: Flushing usage events
+[0m15:35:38.497956 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:36:54.208453 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c4e1d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10db8f890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10db8f750>]}
+
+
+============================== 15:36:54.211794 | 1a247b5e-87eb-449e-83a4-a0607d99dc90 ==============================
+[0m15:36:54.211794 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:36:54.212239 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'empty': 'False', 'send_anonymous_usage_stats': 'True', 'hints_enabled': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'log_cache_events': 'False', 'cache_selected_only': 'False', 'invocation_command': 'dbt run', 'partial_parse': 'True', 'indirect_selection': 'eager', 'introspect': 'True', 'warn_error': 'None', 'write_json': 'True', 'profiles_dir': '/Users/rosewuapo/.dbt', 'quiet': 'False', 'printer_width': '80', 'use_colors': 'True', 'version_check': 'True', 'debug': 'False', 'maximum_seed_size_mib': '1', 'fail_fast': 'False', 'log_format': 'default', 'static_parser': 'True', 'no_print': 'None'}
+[0m15:36:54.212624 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/rosewuapo/Projects/Data Projects/Corner Shop Pipeline/dbt_project_files/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:36:54.214888 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.058546085, "process_in_blocks": "0", "process_kernel_time": 0.152145, "process_mem_max_rss": "122912768", "process_out_blocks": "0", "process_user_time": 0.73669}
+[0m15:36:54.215272 [debug] [MainThread]: Command `dbt run` failed at 15:36:54.215215 after 0.06 seconds
+[0m15:36:54.215470 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10db8be10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dc20cb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dbcb570>]}
+[0m15:36:54.215647 [debug] [MainThread]: Flushing usage events
+[0m15:36:54.615895 [debug] [MainThread]: An error was encountered while trying to flush usage events
