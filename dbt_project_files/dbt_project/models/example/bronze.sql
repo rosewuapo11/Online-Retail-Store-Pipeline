@@ -1,2 +1,2 @@
 select *
-from {{('online_retail')}}
+from {{ref('online_retail')}}
