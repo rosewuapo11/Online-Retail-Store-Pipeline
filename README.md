@@ -1,4 +1,4 @@
-## Corner Store Data Pipeline
+## Online Retail Store Data Pipeline
 
 An end-to-end data pipeline that simulates a small online retailer: data flows from an operational (OLTP) database into an analytical (OLAP) warehouse, where it is cleaned and modelled with dbt.
 
